@@ -1,8 +1,8 @@
 {
- "started": "2026-12-05T01:52:16.561Z",
+ "started": "2026-12-06T01:40:47.949Z",
  "ok": true,
  "checks": {
-  "total_header": 4837,
+  "total_header": 4836,
   "per_page": 20,
   "link_header_present": true,
   "fields_first_item": [
@@ -16,7 +16,7 @@
    "images"
   ],
   "page_param_works": true,
-  "items_downloaded": 4837,
+  "items_downloaded": 4836,
   "non_visible_returned": 0,
   "url_samples": [
    {
@@ -32,11 +32,11 @@
     "status": 200
    },
    {
-    "id": "8684147",
+    "id": "8684155",
     "status": 200
    },
    {
-    "id": "9780874",
+    "id": "9780881",
     "status": 200
    }
   ],
@@ -46,7 +46,7 @@
    "medium": 403
   }
  },
- "finished": "2026-12-05T02:20:30.082Z",
- "count": 4837,
+ "finished": "2026-12-06T02:09:20.240Z",
+ "count": 4836,
  "image_variant": "original"
 }
