@@ -1,8 +1,8 @@
 {
- "started": "2026-12-16T01:33:15.756Z",
+ "started": "2026-12-17T01:25:31.374Z",
  "ok": true,
  "checks": {
-  "total_header": 4762,
+  "total_header": 4761,
   "per_page": 20,
   "link_header_present": true,
   "fields_first_item": [
@@ -16,7 +16,7 @@
    "images"
   ],
   "page_param_works": true,
-  "items_downloaded": 4762,
+  "items_downloaded": 4761,
   "non_visible_returned": 0,
   "url_samples": [
    {
@@ -46,7 +46,7 @@
    "medium": 403
   }
  },
- "finished": "2026-12-16T02:01:26.304Z",
- "count": 4762,
+ "finished": "2026-12-17T01:54:05.358Z",
+ "count": 4761,
  "image_variant": "original"
 }
