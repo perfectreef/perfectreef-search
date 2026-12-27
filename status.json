@@ -1,5 +1,5 @@
 {
- "started": "2026-12-26T06:15:59.546Z",
+ "started": "2026-12-27T06:01:46.001Z",
  "ok": true,
  "checks": {
   "total_header": 4775,
@@ -46,7 +46,7 @@
    "medium": 403
   }
  },
- "finished": "2026-12-26T06:44:04.475Z",
+ "finished": "2026-12-27T06:30:30.699Z",
  "count": 4775,
  "image_variant": "original"
 }
